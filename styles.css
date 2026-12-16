@@ -258,7 +258,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .hx-chips { list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .hx-chips li { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font-size: .9rem; font-weight: 500; }
 .hx-art { display: flex; flex-direction: column; align-items: center; text-align: center; }
-.hx-icon { width: clamp(160px, 22vw, 250px); margin-bottom: 16px; }
+.hx-icon { width: clamp(130px, 16vw, 200px); margin-bottom: 14px; }
 .hx-presents { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 22px; }
 .hx-presents-logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
 .hx-presents-logos li { background: #fff; border: 1px solid var(--line); border-radius: 12px; height: 50px; padding: 8px 10px; display: flex; align-items: center; }
@@ -271,10 +271,9 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .hx-name .hx-wordmark { margin-bottom: 0; }
 .hx-year { font-size: clamp(2.2rem, 4.6vw, 3.6rem); font-weight: 800; letter-spacing: -0.04em; color: var(--green); line-height: .8; }
 .hx-wordmark { width: clamp(220px, 30vw, 360px); margin-bottom: 14px; }
-.countdown { display: flex; gap: 10px; margin-top: 22px; }
-.countdown div { background: var(--ink); color: #fff; border-radius: 14px; padding: 12px 22px; min-width: 120px; text-align: center; }
-.countdown b { display: block; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
-.countdown span { font-size: .78rem; color: #c9cbc7; }
+.hx-kicker { flex-wrap: wrap; row-gap: 6px; }
+.kicker-count { background: var(--ink); color: #fff; border-radius: 999px; padding: 3px 12px; font-size: .85rem; font-weight: 500; }
+.kicker-count b { font-weight: 800; }
 
 .strip { background: var(--green); color: #fff; }
 .strip-inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 26px 0; text-align: center; }
@@ -313,7 +312,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 @media (max-width: 900px) {
   .hx-grid { grid-template-columns: 1fr; }
   .hx-art { order: -1; }
-  .hx-icon { width: 120px; }
+  .hx-icon { display: none; }
   .hx-presents-logos { gap: 6px; }
   .hx-presents-logos li { height: 40px; padding: 6px; border-radius: 10px; }
   .hx-presents-logos img { height: 22px; }
