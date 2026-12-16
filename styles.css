@@ -334,3 +334,6 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .hx-actions .btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+
+.hx-name-stack { flex-direction: column; align-items: center; gap: 6px; }
+.hx-name-stack .hx-year { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: .3em; padding-left: .3em; line-height: 1; }
