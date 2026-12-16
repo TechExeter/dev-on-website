@@ -260,8 +260,9 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .hx-art { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .hx-icon { width: clamp(130px, 16vw, 200px); margin-bottom: 14px; }
 .hx-presents { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 22px; }
-.hx-presents-logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
-.hx-presents-logos li { background: #fff; border: 1px solid var(--line); border-radius: 12px; height: 50px; padding: 8px 10px; display: flex; align-items: center; }
+.hx-presents-logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.hx-presents-logos li { height: 44px; padding: 0 6px; display: flex; align-items: center; }
+.hx-presents-logos img { filter: grayscale(1) brightness(0); opacity: .85; }
 .hx-presents-logos img { height: 28px; width: auto; }
 .hx-presents-logos img.pl-square { height: 34px; }
 .hx-presents-logos img.pl-dcc { width: 80px; height: 29px; }
@@ -315,7 +316,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .hx-icon { width: 84px; margin-bottom: 10px; }
   .hx-kicker { display: flex; justify-content: center; text-align: center; border-radius: 20px; }
   .hx-presents-logos { gap: 6px; }
-  .hx-presents-logos li { height: 40px; padding: 6px; border-radius: 10px; }
+  .hx-presents-logos li { height: 34px; padding: 0 3px; }
   .hx-presents-logos img { height: 22px; }
   .hx-presents-logos img.pl-square { height: 26px; }
   .hx-presents-logos img.pl-dcc { width: 61px; height: 22px; }
