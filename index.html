@@ -64,121 +64,117 @@
         <img src="assets/devon-wordmark.png" alt="Dev.On" class="brand-wordmark" width="690" height="170">
       </a>
       <nav class="site-nav" aria-label="Main">
-        <a href="#about">About</a>
+        <a href="#why">Why come</a>
         <a href="#tracks">Tracks</a>
         <a href="#day">The day</a>
         <a href="#venue">Venue</a>
         <a href="#faq">FAQ</a>
-        <a href="#partners">Partners</a>
-        <a href="#tickets" class="nav-cta">Tickets</a>
+        <a href="#tickets" class="nav-cta">Get tickets</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="container hero-inner">
-        <img src="assets/devon-icon.png" alt="" class="hero-icon" width="490" height="495">
-        <h1 class="hero-title">
-          <img src="assets/devon-wordmark.png" alt="Dev.On" width="690" height="170">
-        </h1>
-        <p class="tagline"><span>Tech careers</span><span class="sep" aria-hidden="true">·</span><span>Built in Devon</span></p>
-        <p class="hero-when">
-          <strong>Tuesday 16 March 2027</strong>
-          <span class="dot" aria-hidden="true"></span>
-          <strong>Exeter Castle</strong>
-        </p>
-        <p class="hero-lede">A one-day tech conference for Devon, built by people who work in tech here, for anyone who wants to build a career here.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#tickets">Tickets on sale end of January</a>
-          <a class="btn btn-secondary" href="dev-on-2027.ics" download>Add to calendar</a>
+    <section class="hx" id="top">
+      <div class="container hx-grid">
+        <div class="hx-copy">
+          <p class="hx-kicker"><span class="pulse" aria-hidden="true"></span>Tuesday 16 March 2027 · Exeter Castle</p>
+          <h1>Your tech career starts <em>here</em>, in Devon.</h1>
+          <p class="hx-lede">One day inside the walls of a castle founded by William the Conqueror, with Devon's tech community. Learn something new in a hands-on workshop, build something real at the hackathon, then celebrate with food trucks and a bar.</p>
+          <div class="hx-actions">
+            <a class="btn btn-primary btn-lg" href="#tickets">Tickets £10 · on sale end of January</a>
+            <a class="btn btn-secondary" href="dev-on-2027.ics" download>Add to calendar</a>
+          </div>
+          <ul class="hx-chips" aria-label="Highlights">
+            <li>Hands-on workshops</li><li>All-day hackathon</li><li>Keynotes</li><li>Evening social</li>
+          </ul>
+        </div>
+        <div class="hx-art">
+          <img src="assets/devon-icon.png" alt="" class="hx-icon" width="490" height="495">
+          <img src="assets/devon-wordmark.png" alt="Dev.On" class="hx-wordmark" width="690" height="170">
+          <p class="tagline"><span>Tech careers</span><span class="sep" aria-hidden="true">·</span><span>Built in Devon</span></p>
+          <div class="countdown" id="countdown" aria-live="polite">
+            <div><b id="cd-d">--</b><span>days</span></div>
+            <div><b id="cd-h">--</b><span>hours</span></div>
+            <div><b id="cd-m">--</b><span>mins</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container narrow">
-        <p class="eyebrow">Save the date</p>
-        <h2>One day. Three tracks. All of Devon's tech community.</h2>
-        <p>Dev.On brings together developers, designers, data people, students, career changers and local businesses for a day of learning, building and inspiration at Exeter Castle. Three tracks run all day, and when the talks finish we carry on into the evening with a social, a bar and food trucks.</p>
-        <ul class="facts">
-          <li><span class="fact-num">1</span><span class="fact-label">day at Exeter Castle</span></li>
-          <li><span class="fact-num">3</span><span class="fact-label">tracks running all day</span></li>
-          <li><span class="fact-num">~150</span><span class="fact-label">places</span></li>
-          <li><span class="fact-num">£10</span><span class="fact-label">ticket</span></li>
-        </ul>
+    <section class="strip">
+      <div class="container strip-inner">
+        <div><b>~150</b><span>places only</span></div>
+        <div><b>3</b><span>tracks all day</span></div>
+        <div><b>90 min</b><span>hands-on workshops</span></div>
+        <div><b>£10</b><span>for the whole day</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <p class="eyebrow">Why come</p>
+        <h2>The best day of the year for Devon tech</h2>
+        <div class="why">
+          <div class="why-card"><h3>Leave with a new skill</h3><p>Pick a workshop by its spice level and get hands-on with AI, productivity tools and Power Platform. Every session is hands-on.</p></div>
+          <div class="why-card"><h3>Build something that matters</h3><p>Solve a real problem from a Devon business with a team you met that morning. Coders and non-coders welcome.</p></div>
+          <div class="why-card"><h3>Meet your people</h3><p>Developers, designers, data folk, students and career changers from across the county, all in one place.</p></div>
+          <div class="why-card"><h3>Stay for the party</h3><p>When the talks wrap up, the day carries on into the evening with a bar and food trucks.</p></div>
+        </div>
       </div>
     </section>
 
     <section class="section section-alt" id="tracks">
       <div class="container">
-        <p class="eyebrow">The tracks</p>
-        <h2>Learn, Build, Inspire</h2>
+        <p class="eyebrow">Three tracks, one ticket</p>
+        <h2>Choose your adventure</h2>
         <div class="tracks">
-          <article class="track">
-            <div class="track-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg>
-            </div>
-            <h3>Learn</h3>
-            <p class="track-sub">Hands-on workshops</p>
-            <p>Free 90-minute workshops on AI, productivity and Power Platform, included with your ticket. Every session has a "spice level" so you can pick the right one, from mild introductions to hot deep dives. Places are first come, first served on the day.</p>
-            <p class="spice" aria-label="Spice levels from mild to hot"><span>🌶️</span><span>🌶️🌶️</span><span>🌶️🌶️🌶️</span></p>
+          <article class="track track-learn">
+            <p class="track-tag">Learn</p>
+            <h3>Hands-on workshops</h3>
+            <p>Free 90-minute sessions on AI, productivity and Power Platform. Every workshop has a spice rating, from mild intros to hot deep dives. First come, first served on the day.</p>
+            <p class="spice" aria-label="Spice levels from mild to hot"><span>🌶️ Mild</span><span>🌶️🌶️ Medium</span><span>🌶️🌶️🌶️ Hot</span></p>
           </article>
-          <article class="track">
-            <div class="track-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M8.6 16.6 4 12l4.6-4.6L10 8.8 6.8 12l3.2 3.2zm6.8 0L14 15.2l3.2-3.2L14 8.8l1.4-1.4L20 12z"/></svg>
-            </div>
-            <h3>Build</h3>
-            <p class="track-sub">All-day hackathon</p>
-            <p>Team up to tackle real problems from Devon businesses. You don't need to code: there's a no-code option so anyone can join in, and starter kits to get you going. Teams show what they built in the end-of-day showcase.</p>
+          <article class="track track-build">
+            <p class="track-tag">Build</p>
+            <h3>All-day hackathon</h3>
+            <p>Real problems from Devon businesses, starter kits to get going, and a no-code route so anyone can join. Show off what your team built in the closing showcase.</p>
+            <p class="track-note">Don't code? You're still wanted.</p>
           </article>
-          <article class="track">
-            <div class="track-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2 14.6 8.6 21.5 9.2 16.2 13.8 17.8 20.6 12 17 6.2 20.6 7.8 13.8 2.5 9.2 9.4 8.6z"/></svg>
-            </div>
-            <h3>Inspire</h3>
-            <p class="track-sub">Keynotes and talks</p>
-            <p>Two keynotes in the castle ballroom, talks from people building tech careers in the region, and a closing session with the hackathon showcase. We'll open a call for talks soon, so start thinking about what you'd like to share.</p>
+          <article class="track track-inspire">
+            <p class="track-tag">Inspire</p>
+            <h3>Keynotes and talks</h3>
+            <p>Two keynotes in the castle ballroom and talks from people building tech careers in the region. Our call for talks opens soon: got a story to tell?</p>
+            <p class="track-note">Keynotes announced soon</p>
           </article>
         </div>
       </div>
     </section>
 
     <section class="section" id="day">
-      <div class="container narrow">
+      <div class="container">
         <p class="eyebrow">The day</p>
-        <h2>How the day runs</h2>
-        <p class="muted">The full timetable will be published nearer the event.</p>
-        <ol class="timeline">
-          <li>
-            <h3>Morning</h3>
-            <p>Arrive at Exeter Castle, opening keynote, then the hackathon kicks off and the first workshops begin.</p>
-          </li>
-          <li>
-            <h3>All day</h3>
-            <p>Workshops, talks and hacking run side by side. Drop into whichever track suits you, or move between them.</p>
-          </li>
-          <li>
-            <h3>Afternoon</h3>
-            <p>Second keynote, then the closing session, where hackathon teams show off what they built.</p>
-          </li>
-          <li>
-            <h3>Evening</h3>
-            <p>The social: a bar, food trucks and plenty of time to talk to people who work in tech across Devon.</p>
-          </li>
+        <h2>From first coffee to last orders</h2>
+        <ol class="flow">
+          <li><span class="flow-time">Morning</span><h3>Kick-off</h3><p>Opening keynote, teams form and the first workshops begin.</p></li>
+          <li><span class="flow-time">All day</span><h3>Learn and build</h3><p>Workshops, talks and hacking side by side. Move between tracks as you like.</p></li>
+          <li><span class="flow-time">Afternoon</span><h3>Showcase</h3><p>Second keynote, then hackathon teams show what they built.</p></li>
+          <li class="flow-evening"><span class="flow-time">Evening</span><h3>The social</h3><p>Bar, food trucks and time to talk to people across Devon tech.</p></li>
         </ol>
+        <p class="muted small">Full timetable published nearer the day.</p>
       </div>
     </section>
 
-    <section class="section section-dark" id="tickets">
+    <section class="section section-dark tickets-x" id="tickets">
       <div class="container narrow center">
         <p class="eyebrow">Tickets</p>
-        <h2>£10 tickets go on sale at the end of January</h2>
-        <p>There are only around 150 places, so put Tuesday 16 March 2027 in your diary now and tell a friend. We'll link to the ticket page here as soon as it's live.</p>
-        <div class="hero-actions">
-          <span class="btn btn-primary is-disabled" aria-disabled="true">Tickets coming end of January</span>
+        <h2>150 places. £10. Don't miss out.</h2>
+        <p>Tickets go on sale at the end of January and we expect them to go quickly. Pop the date in your calendar now so you're ready.</p>
+        <div class="hx-actions center-actions">
+          <span class="btn btn-primary btn-lg is-disabled" aria-disabled="true">Tickets on sale end of January</span>
           <a class="btn btn-ghost" href="dev-on-2027.ics" download>Add to calendar</a>
         </div>
+        <p class="share">Know someone who'd love this? <button type="button" id="share-btn" class="link-btn">Copy the link to share</button> <span id="share-ok" class="share-ok" hidden>Copied!</span></p>
       </div>
     </section>
 
@@ -186,9 +182,9 @@
       <div class="container venue">
         <div>
           <p class="eyebrow">Venue</p>
-          <h2>Exeter Castle</h2>
-          <p>Castle Street, Exeter EX4 3PU</p>
-          <p>Right in the centre of Exeter, a short walk from Exeter Central station and the city's bus routes. Keynotes are in the main ballroom, with separate rooms for workshops and the hackathon.</p>
+          <h2>A conference in a castle</h2>
+          <p>Exeter Castle, Castle Street, Exeter EX4 3PU</p>
+          <p>Right in the centre of Exeter and a short walk from Exeter Central station. Keynotes are in the grand ballroom, with separate rooms for workshops and the hackathon.</p>
           <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Exeter+Castle+Castle+Street+Exeter+EX4+3PU" target="_blank" rel="noopener">Open in maps</a>
         </div>
         <dl class="venue-facts">
@@ -246,6 +242,11 @@
     </section>
   </main>
 
+  <div class="sticky-cta" aria-hidden="false">
+    <span><b>16 March</b> · Exeter Castle</span>
+    <a class="btn btn-primary" href="#tickets">Tickets £10</a>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <img src="assets/devon-icon.png" alt="" class="footer-icon" width="490" height="495">
@@ -253,5 +254,21 @@
       <p class="muted">Tech careers · Built in Devon</p>
     </div>
   </footer>
+  <script>
+  {
+    const target = new Date('2027-03-16T09:00:00Z').getTime();
+    const d = document.getElementById('cd-d'), h = document.getElementById('cd-h'), m = document.getElementById('cd-m');
+    const tick = () => {
+      let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+      d.textContent = Math.floor(s / 86400); h.textContent = Math.floor(s % 86400 / 3600); m.textContent = Math.floor(s % 3600 / 60);
+    };
+    tick(); setInterval(tick, 30000);
+    const btn = document.getElementById('share-btn'), ok = document.getElementById('share-ok');
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText('https://dev-on.uk/'); ok.hidden = false; setTimeout(() => ok.hidden = true, 2500); }
+      catch (e) { ok.textContent = 'dev-on.uk'; ok.hidden = false; }
+    });
+  }
+  </script>
 </body>
 </html>
