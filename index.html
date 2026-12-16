@@ -94,9 +94,7 @@
           <img src="assets/devon-wordmark.png" alt="Dev.On" class="hx-wordmark" width="690" height="170">
           <p class="tagline"><span>Tech careers</span><span class="sep" aria-hidden="true">·</span><span>Built in Devon</span></p>
           <div class="countdown" id="countdown" aria-live="polite">
-            <div><b id="cd-d">--</b><span>days</span></div>
-            <div><b id="cd-h">--</b><span>hours</span></div>
-            <div><b id="cd-m">--</b><span>mins</span></div>
+            <div><b id="cd-d">--</b><span>days to go</span></div>
           </div>
         </div>
       </div>
@@ -257,12 +255,11 @@
   <script>
   {
     const target = new Date('2027-03-16T09:00:00Z').getTime();
-    const d = document.getElementById('cd-d'), h = document.getElementById('cd-h'), m = document.getElementById('cd-m');
+    const d = document.getElementById('cd-d');
     const tick = () => {
-      let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
-      d.textContent = Math.floor(s / 86400); h.textContent = Math.floor(s % 86400 / 3600); m.textContent = Math.floor(s % 3600 / 60);
+      d.textContent = Math.max(0, Math.ceil((target - Date.now()) / 86400000));
     };
-    tick(); setInterval(tick, 30000);
+    tick(); setInterval(tick, 60000);
     const btn = document.getElementById('share-btn'), ok = document.getElementById('share-ok');
     btn.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText('https://dev-on.uk/'); ok.hidden = false; setTimeout(() => ok.hidden = true, 2500); }
