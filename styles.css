@@ -217,17 +217,17 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .partners-lede { max-width: 620px; }
 .partner-grid {
   list-style: none; padding: 0; margin: 28px 0 0;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;
 }
 .partner-grid .partner {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
   height: 140px; display: grid; place-items: center; padding: 24px 28px;
+  flex: 0 1 calc((100% - 32px) / 3);
 }
 .partner img { max-height: 64px; max-width: 100%; width: auto; object-fit: contain; }
 .partner-techexeter img, .partner-digital-plymouth img { max-height: 88px; }
-.partner-uk-gov img { max-height: 46px; }
 @media (max-width: 720px) {
-  .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner-grid .partner { flex-basis: calc((100% - 16px) / 2); }
   .partner-grid .partner { height: 110px; padding: 16px; }
   .partner img { max-height: 48px; }
 }
