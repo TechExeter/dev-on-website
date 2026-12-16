@@ -312,7 +312,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 @media (max-width: 900px) {
   .hx-grid { grid-template-columns: 1fr; }
   .hx-art { order: -1; }
-  .hx-icon { display: none; }
+  .hx-icon { width: 84px; margin-bottom: 10px; }
   .hx-kicker { display: flex; justify-content: center; text-align: center; border-radius: 20px; }
   .hx-presents-logos { gap: 6px; }
   .hx-presents-logos li { height: 40px; padding: 6px; border-radius: 10px; }
