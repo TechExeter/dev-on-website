@@ -344,3 +344,23 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 
 .hx-name-stack { flex-direction: column; align-items: center; gap: 6px; }
 .hx-name-stack .hx-year { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: .3em; padding-left: .3em; line-height: 1; }
+
+/* Communities page */
+.comm-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; margin-bottom: 18px; }
+.comm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.comm-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; }
+.comm-card h2 { font-size: 1.5rem; margin: 0 0 2px; }
+.comm-card p { color: var(--ink-soft); }
+.comm-card .btn { margin-top: auto; align-self: flex-start; }
+.comm-where { font-size: .85rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--green) !important; margin: 0 0 12px; }
+.comm-logo { height: 72px; display: flex; align-items: center; margin-bottom: 18px; }
+.comm-logo img { height: 56px; width: auto; }
+.comm-logo img.pl-square, .comm-logo img.pl-dp { height: 72px; width: 72px; }
+.comm-support { display: flex; align-items: center; gap: 20px; text-align: left; background: var(--bg-alt); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 32px; }
+.comm-support p { margin: 0; }
+.comm-dcc { width: 140px; flex-shrink: 0; }
+.site-nav a[aria-current="page"] { color: var(--ink); background: var(--bg-alt); }
+@media (max-width: 760px) {
+  .comm-grid { grid-template-columns: 1fr; }
+  .comm-support { flex-direction: column; text-align: center; }
+}
