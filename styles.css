@@ -356,7 +356,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .comm-logo { height: 72px; display: flex; align-items: center; margin-bottom: 18px; }
 .comm-logo img { height: 56px; width: auto; }
 .comm-logo img.pl-square, .comm-logo img.pl-dp { height: 72px; width: 72px; }
-.comm-support { display: flex; align-items: center; gap: 20px; text-align: left; background: var(--bg-alt); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 48px; }
+.comm-support { display: flex; align-items: center; gap: 20px; text-align: left; background: var(--bg-alt); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 32px; }
 .comm-support p { margin: 0; }
 .comm-dcc { width: 140px; flex-shrink: 0; }
 .site-nav a[aria-current="page"] { color: var(--ink); background: var(--bg-alt); }
