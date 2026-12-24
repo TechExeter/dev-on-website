@@ -392,4 +392,5 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .hx-copy .hx-actions, .hx-chips { justify-content: center; }
   .tracks { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); }
   .tickets-x h2 { text-wrap: balance; }
+  .venue { align-items: center; }
 }
