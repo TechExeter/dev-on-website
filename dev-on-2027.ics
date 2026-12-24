@@ -10,7 +10,7 @@ DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Dev.On 2027
 LOCATION:Exeter Castle\, Castle Street\, Exeter EX4 3PU
-DESCRIPTION:A one-day tech conference for Devon: workshops\, an all-day hackathon\, keynotes and an evening social. £10 tickets on sale end of January.
+DESCRIPTION:A one-day tech conference for Devon: workshops\, hackathons all day\, keynotes and an evening social. £10 tickets on sale end of January.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
