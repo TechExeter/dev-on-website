@@ -9,7 +9,7 @@ It's a plain static site (HTML + CSS, no build step), hosted on GitHub Pages.
 | File | What it is |
 | --- | --- |
 | `index.html` | The home page |
-| `communities/index.html` | The Communities page |
+| `communities/index.html` | Sends old links to the communities section of the home page |
 | `styles.css` | Styles (Inter, background `#F9F9F8`, green/black/white) |
 | `assets/devon-icon.png` | Glossy Devon-flag icon with drop shadow (transparent PNG, cut from the original logo) |
 | `assets/devon-wordmark.png` | "Dev.On" wordmark with the power-symbol O |
