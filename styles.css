@@ -382,6 +382,8 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .partner a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .partner:has(a:hover), .partner:has(a:focus-visible) { border-color: var(--green); }
 
+.hx-brand { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
 /* Wide screens: branding across the top, headline centred underneath */
 @media (min-width: 901px) {
   .hx:not(.comm-hero) { padding: 44px 0 72px; background: radial-gradient(ellipse at 50% 30%, #fff 0%, var(--bg) 60%); }
@@ -409,4 +411,21 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .partner-grid .partner { flex: 1 1 0; min-width: 0; height: 112px; padding: 16px; }
   .partner img { max-height: 52px; }
   .partner-techexeter img, .partner-digital-plymouth img { max-height: 72px; }
+}
+
+/* Wide screens: logos across the top, branding and date on the left, headline on the right */
+@media (min-width: 901px) {
+  .hx-split .hx-grid { grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); column-gap: 64px; row-gap: 0; }
+  .hx-split .hx-art, .hx-split .hx-copy { display: contents; }
+  .hx-split .hx-presents { grid-column: 1 / -1; grid-row: 1; margin-bottom: 48px; }
+  .hx-split .hx-brand { grid-column: 1; grid-row: 2; align-self: end; }
+  .hx-split .hx-icon { width: 170px; }
+  .hx-split .hx-kicker { grid-column: 1; grid-row: 3; align-self: start; justify-self: center; margin: 20px 0 0; }
+  .hx-split .hx-main { grid-column: 2; grid-row: 2 / 4; text-align: left; }
+  .hx-split h1 { max-width: none; margin-inline: 0; }
+  .hx-split .hx-actions, .hx-split .hx-chips { justify-content: flex-start; }
+  .hx-split .hx-brand .tagline { white-space: nowrap; font-size: clamp(.72rem, 1.1vw, .95rem); letter-spacing: .12em; }
+  .hx-split .hx-kicker { justify-content: center; }
+  .hx-split .hx-chips { gap: 6px; }
+  .hx-split .hx-chips li { font-size: .8rem; padding: 5px 9px; }
 }
