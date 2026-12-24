@@ -8,7 +8,8 @@ It's a plain static site (HTML + CSS, no build step), hosted on GitHub Pages.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole one-page site |
+| `index.html` | The home page |
+| `communities/index.html` | The Communities page |
 | `styles.css` | Styles (Inter, background `#F9F9F8`, green/black/white) |
 | `assets/devon-icon.png` | Glossy Devon-flag icon with drop shadow (transparent PNG, cut from the original logo) |
 | `assets/devon-wordmark.png` | "Dev.On" wordmark with the power-symbol O |
@@ -17,6 +18,9 @@ It's a plain static site (HTML + CSS, no build step), hosted on GitHub Pages.
 | `dev-on-2027.ics` | "Add to calendar" file |
 | `favicon.*`, `apple-touch-icon.png` | Browser and home-screen icons |
 | `404.html` | Not-found page |
+| `*.webp` in `assets/` | Smaller copies of the PNG logos, which the pages load. Replace both if a logo changes |
+| `assets/fonts/` | The Inter font (Open Font License), served from the site itself |
+| `robots.txt`, `sitemap.xml` | Help search engines find the pages. Add new pages to `sitemap.xml` |
 
 To preview locally, open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
 

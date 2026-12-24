@@ -3,14 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dev.On 2027 · Tech careers, built in Devon · 16 March, Exeter Castle</title>
-  <meta name="description" content="Dev.On is a one-day tech conference for Devon at Exeter Castle on Tuesday 16 March 2027: hands-on workshops, hackathons all day on real local problems, keynotes and an evening social.">
+  <title>Dev.On 2027 · Devon tech conference · Exeter, 16 March</title>
+  <meta name="description" content="Devon's one-day tech conference at Exeter Castle on Tuesday 16 March 2027. Hands-on workshops, hackathons, talks and an evening social. Tickets £10.">
+  <link rel="canonical" href="https://dev-on.uk/">
   <meta name="theme-color" content="#F9F9F8">
 
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dev-on.uk/">
+  <meta property="og:site_name" content="Dev.On">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Dev.On 2027 · 16 March, Exeter Castle">
   <meta property="og:description" content="A one-day tech conference for Devon: workshops, hackathons all day, keynotes and an evening social. £10 tickets on sale end of January.">
-  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image" content="https://dev-on.uk/assets/og-image.png">
+  <meta property="og:image:alt" content="Dev.On logo with the date, Tuesday 16 March 2027, and venue, Exeter Castle">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -19,9 +24,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -29,7 +32,12 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Dev.On 2027",
-    "description": "A one-day tech conference for Devon with hands-on workshops, hackathons all day, keynotes and an evening social.",
+    "description": "Devon's one-day tech conference at Exeter Castle on Tuesday 16 March 2027. Hands-on workshops, hackathons, talks and an evening social.",
+    "url": "https://dev-on.uk/",
+    "image": [
+      "https://dev-on.uk/assets/og-image.png"
+    ],
+    "inLanguage": "en-GB",
     "startDate": "2027-03-16",
     "endDate": "2027-03-16",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -42,15 +50,39 @@
         "streetAddress": "Castle Street",
         "addressLocality": "Exeter",
         "postalCode": "EX4 3PU",
-        "addressCountry": "GB"
+        "addressCountry": "GB",
+        "addressRegion": "Devon"
       }
     },
     "offers": {
       "@type": "Offer",
       "price": "10",
       "priceCurrency": "GBP",
-      "availability": "https://schema.org/PreOrder"
-    }
+      "availability": "https://schema.org/PreOrder",
+      "url": "https://dev-on.uk/#tickets"
+    },
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Tech Exeter",
+        "url": "https://www.meetup.com/techexeter/"
+      },
+      {
+        "@type": "Organization",
+        "name": "PyData Exeter",
+        "url": "https://www.meetup.com/pydata-exeter/"
+      },
+      {
+        "@type": "Organization",
+        "name": "ProductTank Exeter",
+        "url": "https://www.meetup.com/ProductTank-Exeter"
+      },
+      {
+        "@type": "Organization",
+        "name": "Digital Plymouth",
+        "url": "https://www.meetup.com/Digital-Plymouth/"
+      }
+    ]
   }
   </script>
 </head>
@@ -60,8 +92,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Dev.On home">
-        <img src="assets/devon-icon.png" alt="" class="brand-icon" width="490" height="495">
-        <img src="assets/devon-wordmark.png" alt="Dev.On" class="brand-wordmark" width="690" height="170">
+        <img src="assets/devon-icon.webp" alt="" class="brand-icon" width="400" height="404">
+        <img src="assets/devon-wordmark.webp" alt="Dev.On" class="brand-wordmark" width="690" height="170">
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#why">Why come</a>
@@ -93,16 +125,16 @@
         <div class="hx-art">
           <div class="hx-presents">
             <ul class="hx-presents-logos" aria-label="Presented by">
-              <li><img src="assets/partners/dcc.svg" alt="Devon County Council" class="pl-dcc"></li>
-              <li><img src="assets/partners/digital-plymouth.svg" alt="Digital Plymouth" class="pl-dp"></li>
-              <li><img src="assets/partners/techexeter.png" alt="Tech Exeter" width="800" height="800" class="pl-square"></li>
-              <li><img src="assets/partners/pydata-mono.png" alt="PyData Exeter" width="800" height="333"></li>
-              <li><img src="assets/partners/producttank.png" alt="ProductTank Exeter" width="800" height="334"></li>
+              <li><img src="assets/partners/dcc.svg" alt="Devon County Council" class="pl-dcc" width="340" height="123"></li>
+              <li><img src="assets/partners/digital-plymouth.svg" alt="Digital Plymouth" class="pl-dp" width="300" height="300"></li>
+              <li><img src="assets/partners/techexeter.webp" alt="Tech Exeter" class="pl-square" width="264" height="264"></li>
+              <li><img src="assets/partners/pydata-mono.webp" alt="PyData Exeter" width="400" height="166"></li>
+              <li><img src="assets/partners/producttank.webp" alt="ProductTank Exeter" width="400" height="167"></li>
             </ul>
             <p>present</p>
           </div>
-          <img src="assets/devon-icon.png" alt="" class="hx-icon" width="490" height="495">
-          <h2 class="hx-name hx-name-stack"><img src="assets/devon-wordmark.png" alt="Dev.On" class="hx-wordmark" width="690" height="170"><span class="hx-year">2027</span></h2>
+          <img src="assets/devon-icon.webp" alt="" class="hx-icon" width="400" height="404">
+          <h2 class="hx-name hx-name-stack"><img src="assets/devon-wordmark.webp" alt="Dev.On" class="hx-wordmark" width="690" height="170"><span class="hx-year">2027</span></h2>
           <p class="tagline"><span>Tech careers</span><span class="sep" aria-hidden="true">·</span><span>Built in Devon</span></p>
         </div>
       </div>
@@ -247,11 +279,11 @@
         <h2>Supported by</h2>
         <p class="muted partners-lede">Dev.On is made possible by these organisations and Devon's tech community groups. <a href="communities/">Meet the communities</a>.</p>
         <ul class="partner-grid">
-          <li class="partner partner-dcc"><img src="assets/partners/dcc.svg" alt="Devon County Council"></li>
-          <li class="partner partner-digital-plymouth"><img src="assets/partners/digital-plymouth.svg" alt="Digital Plymouth"></li>
-          <li class="partner partner-techexeter"><img src="assets/partners/techexeter.png" alt="Tech Exeter"></li>
-          <li class="partner partner-pydata"><img src="assets/partners/pydata.png" alt="PyData Exeter"></li>
-          <li class="partner partner-producttank"><img src="assets/partners/producttank.png" alt="ProductTank Exeter"></li>
+          <li class="partner partner-dcc"><img loading="lazy" src="assets/partners/dcc.svg" alt="Devon County Council" width="340" height="123"></li>
+          <li class="partner partner-digital-plymouth"><img loading="lazy" src="assets/partners/digital-plymouth.svg" alt="Digital Plymouth" width="300" height="300"></li>
+          <li class="partner partner-techexeter"><img loading="lazy" src="assets/partners/techexeter.webp" alt="Tech Exeter" width="264" height="264"></li>
+          <li class="partner partner-pydata"><img loading="lazy" src="assets/partners/pydata.webp" alt="PyData Exeter" width="400" height="166"></li>
+          <li class="partner partner-producttank"><img loading="lazy" src="assets/partners/producttank.webp" alt="ProductTank Exeter" width="400" height="167"></li>
         </ul>
       </div>
     </section>
@@ -264,7 +296,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <img src="assets/devon-icon.png" alt="" class="footer-icon" width="490" height="495">
+      <img loading="lazy" src="assets/devon-icon.webp" alt="" class="footer-icon" width="400" height="404">
       <p><strong>Dev.On 2027</strong> · Tuesday 16 March 2027 · Exeter Castle</p>
       <p class="muted">Tech careers · Built in Devon</p>
     </div>

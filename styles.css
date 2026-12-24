@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/inter-latin.woff2") format("woff2");
+}
+
 :root {
   --bg: #F9F9F8;
   --bg-alt: #F1F2EF;
@@ -224,7 +232,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   height: 140px; display: grid; place-items: center; padding: 24px 28px;
   flex: 0 1 calc((100% - 32px) / 3);
 }
-.partner img { max-height: 64px; max-width: 100%; width: auto; object-fit: contain; }
+.partner img { max-height: 64px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
 .partner-techexeter img, .partner-digital-plymouth img { max-height: 88px; }
 @media (max-width: 720px) {
   .partner-grid .partner { flex-basis: calc((100% - 16px) / 2); }
@@ -280,7 +288,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
 .strip { background: var(--green); color: #fff; }
 .strip-inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 26px 0; text-align: center; }
 .strip b { display: block; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; }
-.strip span { font-size: .92rem; color: #d7efdf; }
+.strip span { font-size: .92rem; color: #E5F5EA; }
 
 .why { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 .why-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
