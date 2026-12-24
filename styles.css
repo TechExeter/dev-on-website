@@ -372,3 +372,24 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .comm-grid { grid-template-columns: 1fr; }
   .comm-support { flex-direction: column; text-align: center; }
 }
+
+/* Wide screens: branding across the top, headline centred underneath */
+@media (min-width: 901px) {
+  .hx:not(.comm-hero) { padding: 44px 0 72px; background: radial-gradient(ellipse at 50% 30%, #fff 0%, var(--bg) 60%); }
+  .hx-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .hx-art { order: -1; }
+  .hx-presents { align-self: stretch; align-items: stretch; gap: 16px; margin-bottom: 24px; }
+  .hx-presents-logos { justify-content: space-between; flex-wrap: nowrap; gap: 24px; }
+  .hx-presents-logos li { height: 84px; padding: 0; }
+  .hx-presents-logos img { height: 64px; }
+  .hx-presents-logos img.pl-square { height: 76px; }
+  .hx-presents-logos img.pl-dcc { width: 188px; height: 68px; }
+  .hx-presents-logos img.pl-dp { width: 82px; height: 82px; }
+  .hx-icon { width: 132px; }
+  .hx-grid .hx-copy { text-align: center; }
+  .hx-copy h1 { max-width: 20ch; margin-inline: auto; text-wrap: balance; }
+  .hx-copy .hx-lede { max-width: 860px; margin-inline: auto; text-wrap: pretty; }
+  .hx-copy .hx-actions, .hx-chips { justify-content: center; }
+  .tracks { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); }
+  .tickets-x h2 { text-wrap: balance; }
+}
