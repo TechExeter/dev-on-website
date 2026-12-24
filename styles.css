@@ -388,7 +388,7 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible {
   .hx-icon { width: 132px; }
   .hx-grid .hx-copy { text-align: center; }
   .hx-copy h1 { max-width: 20ch; margin-inline: auto; text-wrap: balance; }
-  .hx-copy .hx-lede { max-width: 860px; margin-inline: auto; text-wrap: pretty; }
+  .hx-copy .hx-lede { max-width: none; font-size: 1.2rem; text-wrap: pretty; }
   .hx-copy .hx-actions, .hx-chips { justify-content: center; }
   .tracks { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); }
   .tickets-x h2 { text-wrap: balance; }
