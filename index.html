@@ -25,6 +25,25 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
+  <script>
+  // Keep section names (#communities) out of the address, so a refresh or a shared link opens at the top.
+  {
+    const clean = () => history.replaceState(null, '', location.pathname + location.search);
+    history.scrollRestoration = 'manual';
+    if (location.hash && performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+      clean();
+      addEventListener('load', () => setTimeout(() => scrollTo({ top: 0, behavior: 'instant' })));
+    }
+    addEventListener('load', () => setTimeout(() => location.hash && clean(), 500));
+    addEventListener('hashchange', () => location.hash && clean());
+    addEventListener('click', e => {
+      const a = e.target.closest?.('a[href^="#"]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      location.replace(a.hash);
+    });
+  }
+  </script>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
